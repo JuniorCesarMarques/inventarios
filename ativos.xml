@@ -1,0 +1,44 @@
+<ativos>
+  <ativo>
+    <codigo>ATV001</codigo>
+    <descricao>Computador Dell Optiplex</descricao>
+    <comentarios>Em perfeito estado</comentarios>
+    <categoria>Informática</categoria>
+    <localizacao>Escritório 1</localizacao>
+    <centroDeCustos>Administrativo</centroDeCustos>
+    <subdivisao>TI</subdivisao>
+    <dataHoraInventariado>2025-01-15T10:30:00</dataHoraInventariado>
+    <status>Ativo</status>
+    <dataHoraCriacao>2024-12-01T08:00:00</dataHoraCriacao>
+    <dataHoraAtualizacao>2025-01-15T10:35:00</dataHoraAtualizacao>
+  </ativo>
+
+  <ativo>
+    <codigo>ATV002</codigo>
+    <descricao>Notebook Lenovo ThinkPad</descricao>
+    <comentarios>Bateria nova</comentarios>
+    <categoria>Informática</categoria>
+    <localizacao>Escritório 2</localizacao>
+    <centroDeCustos>Comercial</centroDeCustos>
+    <subdivisao>Vendas</subdivisao>
+    <dataHoraInventariado>2025-01-14T09:10:00</dataHoraInventariado>
+    <status>Ativo</status>
+    <dataHoraCriacao>2024-11-25T11:40:00</dataHoraCriacao>
+    <dataHoraAtualizacao>2025-01-14T09:15:00</dataHoraAtualizacao>
+  </ativo>
+
+  <ativo>
+    <codigo>ATV003</codigo>
+    <descricao>Impressora HP LaserJet</descricao>
+    <comentarios>Precisa de toner</comentarios>
+    <categoria>Impressão</categoria>
+    <localizacao>Recepção</localizacao>
+    <centroDeCustos>Operacional</centroDeCustos>
+    <subdivisao>Atendimento</subdivisao>
+    <dataHoraInventariado>2025-01-10T14:20:00</dataHoraInventariado>
+    <status>Inativo</status>
+    <dataHoraCriacao>2024-10-18T15:22:00</dataHoraCriacao>
+    <dataHoraAtualizacao>2025-01-10T14:22:00</dataHoraAtualizacao>
+  </ativo>
+
+
